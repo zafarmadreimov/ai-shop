@@ -2,6 +2,9 @@
   "name": "ai-shop",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
     "@alan-ai/alan-sdk-web": "^1.8.66",
     "@alan-ai/cordova-plugin-alan-voice": "^3.8.0",
